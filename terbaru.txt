@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SD Negeri Bangkes 04 Kadur - Official Website</title>
+    <!-- Hubungkan ke CSS Eksternal (jika dipisah) atau gunakan style di bawah ini -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigasi Utama -->
+    <header>
+        <div class="logo">🏫 SDN Bangkes 04</div>
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#profil">Profil</a>
+            <a href="#guru">Guru & Staf</a>
+            <a href="#galeri">Galeri</a>
+            <a href="#buku-tamu">📖 Buku Tamu</a>
+            <a href="#spmb">SPMB Online</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- Teks Berjalan (Running Text) -->
+    <div class="running-text-container">
+        <div class="running-text">
+            📢 Informasi: Selamat Datang di website SD Negeri Bangkes 04 Kadur | Pendaftaran SPMB Telah Dibuka! Mohon Isi Buku Tamu Digital Saat Berkunjung.
+        </div>
+    </div>
+
+    <!-- Banner Utama (Hero Section) -->
+    <section class="hero" id="beranda">
+        <h1>Selamat Datang di Website SD Negeri Bangkes 04 Kadur</h1>
+        <p>Unggul dalam Prestasi, Berkarakter, dan Berbudaya Lingkungan</p>
+        <a href="#buku-tamu" class="btn-cta">Isi Buku Tamu</a>
+        <a href="#spmb" class="btn-cta secondary">Daftar SPMB Online</a>
+    </section>
+
+    <div class="container">
+        
+        <!-- Section Profil & Identitas Sekolah -->
+        <section id="profil">
+            <h2>Profil & Identitas Sekolah</h2>
+            <div class="info-box">
+                <p><strong>Selamat Datang di Website Resmi SD Negeri Bangkes 04 Kadur!</strong></p>
+                <br>
+                <p>SD Negeri Bangkes 04 berkomitmen untuk menyelenggarakan pendidikan dasar yang berkualitas, membentuk kepribadian siswa yang berakhlak mulia, serta mengembangkan potensi akademis dan non-akademis anak didik secara optimal.</p>
+                <br>
+                <hr style="border: 0.5px solid #eee; margin: 1rem 0;">
+                <p><strong>NPSN:</strong> 20528258</p>
+                <p><strong>Kecamatan:</strong> Kadur | <strong>Kabupaten:</strong> Pamekasan</p>
+                <p><strong>Status Sekolah:</strong> Negeri | <strong>Akreditasi:</strong> B</p>
+            </div>
+        </section>
+
+        <!-- Section Fasilitas & Keunggulan -->
+        <section id="keunggulan">
+            <h2>Fasilitas & Program Keunggulan</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>📖 Kurikulum Berkarakter</h3>
+                    <p>Fokus pada pengembangan moral, kedisiplinan, dan budi pekerti peserta didik.</p>
+                </div>
+                <div class="card">
+                    <h3>👩‍🏫 Tenaga Pendidik Berilmu</h3>
+                    <p>Bimbingan dari guru-guru berpengalaman dan berdedikasi tinggi.</p>
+                </div>
+                <div class="card">
+                    <h3>🎨 Kegiatan Ekstrakurikuler</h3>
+                    <p>Wadah pengembangan bakat siswa di bidang Pramuka, Olahraga, dan Seni.</p>
+                </div>
+                <div class="card">
+                    <h3>🌱 Lingkungan Asri</h3>
+                    <p>Suasana sekolah yang bersih dan nyaman untuk mendukung proses belajar mengajar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Daftar Tenaga Pendidik -->
+        <section id="guru">
+            <h2>Tenaga Pendidik & Staf</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Nama Kepala Sekolah, S.Pd.</h3>
+                    <p><strong>Jabatan:</strong> Kepala Sekolah</p>
+                </div>
+                <div class="card">
+                    <h3>Guru Kelas 1 - 3, S.Pd.</h3>
+                    <p><strong>Jabatan:</strong> Guru Kelas Rendah</p>
+                </div>
+                <div class="card">
+                    <h3>Guru Kelas 4 - 6, S.Pd.</h3>
+                    <p><strong>Jabatan:</strong> Guru Kelas Tinggi</p>
+                </div>
+                <div class="card">
+                    <h3>Guru PJOK / Agama, S.Pd.</h3>
+                    <p><strong>Jabatan:</strong> Guru Mata Pelajaran</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Galeri Kegiatan -->
+        <section id="galeri">
+            <h2>Galeri Kegiatan Sekolah</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>📷 Kegiatan Belajar Mengajar</h3>
+                    <p>Suasana kelas yang interaktif dan menyenangkan.</p>
+                </div>
+                <div class="card">
+                    <h3>🚩 Upacara Bendera</h3>
+                    <p>Melatih kedisiplinan dan jiwa nasionalisme siswa.</p>
+                </div>
+                <div class="card">
+                    <h3>🏕️ Ekstrakurikuler Pramuka</h3>
+                    <p>Pembentukan karakter, kemandirian, dan kerja sama tim.</p>
+                </div>
+                <div class="card">
+                    <h3>🧹 Penghijauan & Kebersihan</h3>
+                    <p>Menjaga kebersihan dan kepedulian lingkungan sekolah.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Buku Tamu Digital (Rekap Excel) -->
+        <section id="buku-tamu">
+            <h2>📖 Buku Tamu Digital Sekolah</h2>
+            <div class="info-box">
+                <p style="text-align: center; margin-bottom: 1.5rem; color: #555;">
+                    Bapak/Ibu Tamu Undangan, Orang Tua, maupun Instansi silakan mengisi formulir di bawah ini saat berkunjung. Data Anda akan otomatis direkap langsung ke berkas Excel Sekolah.
+                </p>
+
+                <div id="status-buku-tamu-success" class="alert alert-success">
+                    ✅ Terima kasih! Data kunjungan Anda telah berhasil disimpan di rekapitulasi Excel.
+                </div>
+
+                <div id="status-buku-tamu-error" class="alert alert-error">
+                    ⚠️ Gagal mengirim data. Silakan periksa koneksi internet Anda.
+                </div>
+
+                <form id="formBukuTamu" name="buku-tamu-sdn-bangkes04">
+                    <label for="nama_tamu">Nama Lengkap & Gelar:</label>
+                    <input type="text" id="nama_tamu" name="nama" placeholder="Contoh: Budi Santoso, M.Pd." required>
+
+                    <label for="instansi">Instansi / Asal / Jabatan:</label>
+                    <input type="text" id="instansi" name="instansi" placeholder="Contoh: Dinas Pendidikan / Wali Murid Kelas 2" required>
+
+                    <label for="no_hp">Nomor HP / WhatsApp:</label>
+                    <input type="tel" id="no_hp" name="no_hp" placeholder="Contoh: 081234567890" required>
+
+                    <label for="maksud">Maksud & Tujuan Kunjungan:</label>
+                    <textarea id="maksud" name="maksud" rows="4" placeholder="Tuliskan alasan atau maksud kunjungan Anda..." required></textarea>
+
+                    <button type="submit" id="btnSubmitTamu">Simpan Data Buku Tamu</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Section Formulir SPMB Online -->
+        <section id="spmb">
+            <h2>Formulir Seleksi Penerimaan Murid Baru (SPMB)</h2>
+            <div class="info-box">
+                <form id="formSPMB" name="spmb-sdn-bangkes04">
+                    <label for="nama_siswa">Nama Lengkap Calon Siswa:</label>
+                    <input type="text" id="nama_siswa" name="nama_siswa" placeholder="Contoh: Ahmad Subagja" required>
+
+                    <label for="ttl">Tempat, Tanggal Lahir:</label>
+                    <input type="text" id="ttl" name="ttl" placeholder="Contoh: Pamekasan, 10 Mei 2018" required>
+
+                    <label for="gender">Jenis Kelamin:</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">-- Pilih Jenis Kelamin --</option>
+                        <option value="Laki-laki">Laki-laki</option>
+                        <option value="Perempuan">Perempuan</option>
+                    </select>
+
+                    <label for="ortu">Nama Orang Tua / Wali:</label>
+                    <input type="text" id="ortu" name="ortu" placeholder="Nama Ayah/Ibu" required>
+
+                    <label for="hp_ortu">Nomor WhatsApp Aktif:</label>
+                    <input type="tel" id="hp_ortu" name="hp_ortu" placeholder="081234567890" required>
+
+                    <button type="submit" id="btnSubmitSPMB">Kirim Pendaftaran SPMB</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Section Informasi Kontak -->
+        <section id="kontak">
+            <h2>Kontak & Alamat</h2>
+            <div class="info-box">
+                <p><strong>📍 Alamat Lengkap:</strong> Desa Bangkes, Kec. Kadur, Kab. Pamekasan, Jawa Timur</p>
+                <p><strong>📞 Telepon/WA:</strong> 0812-3456-7890</p>
+                <p><strong>✉️ Email Resmi:</strong> sdn.bangkes04@gmail.com</p>
+                <p><strong>🕒 Jam Operasional:</strong> Senin - Sabtu (07.00 - 12.00 WIB)</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 SD Negeri Bangkes 04 Kadur. Seluruh Hak Cipta Dilindungi.</p>
+    </footer>
+
+    <!-- Hubungkan ke Berkas JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

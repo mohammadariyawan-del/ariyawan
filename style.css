@@ -1,0 +1,273 @@
+/* ==========================================================================
+   STYLE.CSS - SD NEGERI BANGKES 04 KADUR
+   ========================================================================== */
+
+/* 1. RESET & BASE STYLES */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f9fc;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* 2. RUNNING TEXT / MARQUEE */
+.running-text-container {
+    background-color: #f6c90e;
+    color: #163172;
+    padding: 0.6rem 0;
+    font-weight: 600;
+    font-size: 0.95rem;
+    overflow: hidden;
+    white-space: nowrap;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.running-text {
+    display: inline-block;
+    padding-left: 100%;
+    animation: marquee 16s linear infinite;
+}
+
+@keyframes marquee {
+    0% { transform: translate(0, 0); }
+    100% { transform: translate(-100%, 0); }
+}
+
+/* 3. HEADER & NAVIGATION */
+header {
+    background-color: #1e56a0;
+    color: #ffffff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 1.2rem;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #f6c90e;
+    text-decoration: underline;
+}
+
+/* 4. HERO BANNER */
+.hero {
+    background: linear-gradient(rgba(30, 86, 160, 0.85), rgba(30, 86, 160, 0.85)), 
+                url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=80') center/cover;
+    color: #ffffff;
+    text-align: center;
+    padding: 4.5rem 1rem;
+}
+
+.hero h1 {
+    font-size: 2.3rem;
+    margin-bottom: 0.6rem;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    margin-bottom: 1.8rem;
+    opacity: 0.95;
+}
+
+.btn-cta {
+    background-color: #f6c90e;
+    color: #163172;
+    padding: 0.82rem 1.6rem;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+    margin: 0.3rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.btn-cta:hover {
+    background-color: #e0b300;
+    transform: translateY(-2px);
+}
+
+.btn-cta.secondary {
+    background-color: #ffffff;
+    color: #1e56a0;
+}
+
+.btn-cta.secondary:hover {
+    background-color: #f0f4f8;
+}
+
+/* 5. LAYOUT & CONTAINERS */
+.container {
+    max-width: 1100px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    margin-bottom: 3.5rem;
+}
+
+h2 {
+    text-align: center;
+    color: #1e56a0;
+    margin-bottom: 1.8rem;
+    font-size: 1.8rem;
+    position: relative;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: #ffffff;
+    padding: 1.6rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    text-align: center;
+    border-top: 4px solid #1e56a0;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.info-box {
+    background: #ffffff;
+    padding: 2.2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+/* 6. FORMS (BUKU TAMU & SPMB) */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+}
+
+form label {
+    font-weight: 600;
+    color: #163172;
+    margin-bottom: -0.4rem;
+}
+
+form input, form select, form textarea {
+    padding: 0.85rem;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 0.98rem;
+    width: 100%;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+form input:focus, form select:focus, form textarea:focus {
+    outline: none;
+    border-color: #1e56a0;
+    box-shadow: 0 0 0 3px rgba(30, 86, 160, 0.15);
+}
+
+form button {
+    background-color: #1e56a0;
+    color: #ffffff;
+    border: none;
+    padding: 0.9rem;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 0.5rem;
+}
+
+form button:hover {
+    background-color: #163172;
+}
+
+form button:disabled {
+    background-color: #a0b4d0;
+    cursor: not-allowed;
+}
+
+/* 7. ALERTS & NOTIFICATIONS */
+.alert {
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1.2rem;
+    text-align: center;
+    font-weight: 600;
+    display: none;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* 8. FOOTER */
+footer {
+    background-color: #163172;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.8rem;
+    margin-top: 3rem;
+    font-size: 0.95rem;
+}
+
+/* 9. RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 0.8rem;
+        padding: 1rem;
+    }
+    nav a {
+        margin: 0 0.4rem;
+        font-size: 0.9rem;
+    }
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+    .info-box {
+        padding: 1.5rem;
+    }
+}
